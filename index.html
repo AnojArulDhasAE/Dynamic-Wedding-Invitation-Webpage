@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO metadata -->
+
+    <meta
+        name="description"
+        content="Join us in celebrating the wedding of Bride and Groom.">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph metadata -->
+
+    <meta property="og:type" content="website">
+
+    <meta
+        property="og:title"
+        content="Wedding Invitation | Bride & Groom">
+
+    <meta
+        property="og:description"
+        content="Together with our families, we invite you to celebrate our special day.">
+
+    <meta
+        property="og:image"
+        content="https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/assets/images/couple/couple-main.jpg">
+
+    <meta
+        property="og:url"
+        content="https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/">
+
+    <meta property="og:site_name" content="Wedding Invitation">
+
+    <!-- Theme metadata -->
+
+    <meta name="theme-color" content="#800020">
+
+    <title>Wedding Invitation</title>
+
+    <!-- Google Fonts will be configured in CSS -->
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="assets/images/decorations/favicon.png">
+
+    <!-- JavaScript files -->
+    <script src="js/config.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ======================================
+         1. Opening Invitation
+    ======================================= -->
+
+    <div id="invitation-opening" class="invitation-opening">
+
+        <div class="opening-content">
+
+            <p class="opening-blessing" data-content="blessing">
+                ॥ ஸ்ரீ ॥
+            </p>
+
+            <h1>Wedding Invitation</h1>
+
+            <p class="opening-message">
+                Together with our families
+            </p>
+
+            <div class="opening-decoration">
+                <!-- Decorative content will be added using CSS -->
+            </div>
+
+            <button
+                id="open-invitation"
+                class="primary-button"
+                type="button">
+
+                Open Invitation
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+         2. Main Invitation
+    ======================================= -->
+
+    <main id="main-invitation" class="main-invitation">
+
+        <!-- Couple Introduction -->
+
+        <section id="home" class="hero-section">
+
+            <div class="hero-content">
+
+                <p class="section-subtitle">
+                    WE INVITE YOU TO CELEBRATE
+                </p>
+
+                <h1 class="couple-names">
+
+                    <span id="bride-name">Bride Name</span>
+
+                    <span class="couple-separator">&</span>
+
+                    <span id="groom-name">Groom Name</span>
+
+                </h1>
+
+                <p class="hero-description">
+                    Two hearts, one beautiful journey.
+                </p>
+
+                <img
+                    id="couple-main-image"
+                    class="couple-main-image"
+                    src="assets/images/couple/couple-main.jpg"
+                    alt="Bride and groom">
+
+                <p id="wedding-date" class="wedding-date">
+                    Wedding Date
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             3. Family Invitation
+        ======================================= -->
+
+        <section id="invitation-message" class="message-section">
+
+            <div class="section-container">
+
+                <h2>With the Blessings of Our Elders</h2>
+
+                <p id="invitation-description">
+                    With immense joy and happiness,
+                    we invite you to join us and bless
+                    our new beginning.
+                </p>
+
+                <div class="family-details">
+
+                    <div class="bride-family">
+                        <h3>Bride's Family</h3>
+                        <p id="bride-family-details"></p>
+                    </div>
+
+                    <div class="groom-family">
+                        <h3>Groom's Family</h3>
+                        <p id="groom-family-details"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             4. Wedding Countdown
+        ======================================= -->
+
+        <section id="countdown" class="countdown-section">
+
+            <div class="section-container">
+
+                <h2>Counting Down to Our Special Day</h2>
+
+                <div class="countdown-container">
+
+                    <div class="countdown-item">
+                        <span id="countdown-days">00</span>
+                        <p>Days</p>
+                    </div>
+
+                    <div class="countdown-item">
+                        <span id="countdown-hours">00</span>
+                        <p>Hours</p>
+                    </div>
+
+                    <div class="countdown-item">
+                        <span id="countdown-minutes">00</span>
+                        <p>Minutes</p>
+                    </div>
+
+                    <div class="countdown-item">
+                        <span id="countdown-seconds">00</span>
+                        <p>Seconds</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             5. Wedding Details
+        ======================================= -->
+
+        <section id="wedding-details" class="details-section">
+
+            <div class="section-container">
+
+                <h2>The Wedding Ceremony</h2>
+
+                <img
+                    id="wedding-venue-image"
+                    class="venue-image"
+                    src="assets/images/decorations/wedding-venue.jpg"
+                    alt="Wedding venue decoration">
+
+                <div class="wedding-information">
+
+                    <div class="detail-item">
+                        <h3>Date</h3>
+                        <p id="ceremony-date"></p>
+                    </div>
+
+                    <div class="detail-item">
+                        <h3>Time</h3>
+                        <p id="ceremony-time"></p>
+                    </div>
+
+                    <div class="detail-item">
+                        <h3>Venue</h3>
+                        <p id="venue-name"></p>
+                        <p id="venue-address"></p>
+                    </div>
+
+                    <a
+                        id="google-maps-link"
+                        class="primary-button"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        View Location
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             6. Wedding Events
+        ======================================= -->
+
+        <section id="events" class="events-section">
+
+            <div class="section-container">
+
+                <h2>Wedding Celebrations</h2>
+
+                <p class="section-description">
+                    Join us for the celebrations
+                    and make our memories even more special.
+                </p>
+
+                <div
+                    id="events-container"
+                    class="events-container">
+
+                    <!-- Event cards will be generated using JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             7. Photo Gallery
+        ======================================= -->
+
+        <section id="gallery" class="gallery-section">
+
+            <div class="section-container">
+
+                <h2>Our Beautiful Memories</h2>
+
+                <p class="section-description">
+                    A glimpse into our journey together.
+                </p>
+
+                <div
+                    id="gallery-container"
+                    class="gallery-container">
+
+                    <!-- Gallery images will be generated using JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             8. Photo Viewer
+        ======================================= -->
+
+        <dialog
+            id="gallery-viewer"
+            class="gallery-viewer">
+
+            <button
+                id="close-gallery"
+                class="close-button"
+                type="button"
+                aria-label="Close image viewer">
+
+                &times;
+
+            </button>
+
+            <img
+                id="gallery-viewer-image"
+                src=""
+                alt="Expanded wedding photograph">
+
+        </dialog>
+
+
+        <!-- ======================================
+             9. RSVP
+        ======================================= -->
+
+        <section id="rsvp" class="rsvp-section">
+
+            <div class="section-container">
+
+                <h2>Will You Join Us?</h2>
+
+                <p>
+                    Your presence would mean the world to us.
+                    Kindly let us know whether you can attend.
+                </p>
+
+                <form id="rsvp-form">
+
+                    <div class="form-group">
+
+                        <label for="guest-name">
+                            Your Name
+                        </label>
+
+                        <input
+                            id="guest-name"
+                            name="guestName"
+                            type="text"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="guest-phone">
+                            Mobile Number
+                        </label>
+
+                        <input
+                            id="guest-phone"
+                            name="guestPhone"
+                            type="tel"
+                            inputmode="tel"
+                            placeholder="Enter your mobile number"
+                            autocomplete="tel">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="attendance">
+                            Will you be attending?
+                        </label>
+
+                        <select
+                            id="attendance"
+                            name="attendance"
+                            required>
+
+                            <option value="">
+                                Select an option
+                            </option>
+
+                            <option value="yes">
+                                Yes, I'll attend
+                            </option>
+
+                            <option value="no">
+                                Sorry, I can't attend
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="guest-count">
+                            Number of Guests
+                        </label>
+
+                        <input
+                            id="guest-count"
+                            name="guestCount"
+                            type="number"
+                            min="1"
+                            max="20"
+                            value="1">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="guest-message">
+                            Message (Optional)
+                        </label>
+
+                        <textarea
+                            id="guest-message"
+                            name="message"
+                            rows="3"
+                            placeholder="Share your wishes"></textarea>
+
+                    </div>
+
+                    <button
+                        id="rsvp-submit"
+                        class="primary-button"
+                        type="submit">
+
+                        Submit RSVP
+
+                    </button>
+
+                    <p
+                        id="rsvp-status"
+                        class="rsvp-status"
+                        role="status"
+                        aria-live="polite">
+
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             10. Final Invitation Message
+        ======================================= -->
+
+        <section id="closing-message" class="closing-section">
+
+            <div class="section-container">
+
+                <h2>With Love & Blessings</h2>
+
+                <p>
+                    We look forward to celebrating
+                    this beautiful occasion with you.
+                </p>
+
+                <p class="closing-couple-names">
+                    <span id="closing-bride-name">Bride Name</span>
+                    &
+                    <span id="closing-groom-name">Groom Name</span>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             11. Footer
+        ======================================= -->
+
+        <footer class="footer">
+
+            <p>
+                Made with Love ❤️
+            </p>
+
+            <p>
+                Wedding Invitation
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ======================================
+         12. Floating Action Buttons
+    ======================================= -->
+
+    <div class="floating-actions">
+
+        <button
+            id="music-toggle"
+            class="floating-button"
+            type="button"
+            aria-label="Play background music"
+            aria-pressed="false">
+
+            ♪
+
+        </button>
+
+        <button
+            id="whatsapp-share"
+            class="floating-button"
+            type="button"
+            aria-label="Share wedding invitation on WhatsApp">
+
+            Share
+
+        </button>
+
+    </div>
+
+
+    <!-- Background Music -->
+
+    <audio
+        id="background-music"
+        loop
+        preload="none">
+
+    </audio>
+
+</body>
+
+</html>

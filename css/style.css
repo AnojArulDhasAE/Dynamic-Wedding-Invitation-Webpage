@@ -1,0 +1,1648 @@
+
+/* ==========================================
+   1. GOOGLE FONTS
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600&family=Noto+Serif:wght@400;500;600;700&display=swap');
+
+
+/* ==========================================
+   2. ROOT VARIABLES
+========================================== */
+
+:root {
+
+    /* Primary colours */
+
+    --primary: #800020;
+
+    --primary-dark: #580017;
+
+    --primary-light: #a52a48;
+
+
+    /* Secondary colours */
+
+    --gold: #c5a253;
+
+    --gold-light: #f4d58d;
+
+    --gold-dark: #95752f;
+
+
+    /* Background colours */
+
+    --background: #fff8e7;
+
+    --background-dark: #f4ead4;
+
+    --surface: #fffdf8;
+
+
+    /* Text colours */
+
+    --text-primary: #3b2416;
+
+    --text-secondary: #71513b;
+
+    --text-light: #fff8e7;
+
+
+    /* Accent */
+
+    --green: #476b45;
+
+
+    /* Typography */
+
+    --font-heading: 'Noto Serif', serif;
+
+    --font-body: 'Noto Sans', sans-serif;
+
+    --font-tamil: 'Noto Sans Tamil', sans-serif;
+
+
+    /* Layout */
+
+    --container-width: 760px;
+
+    --section-padding: 50px 20px;
+
+
+    /* Borders and shadows */
+
+    --border-gold: 1px solid var(--gold);
+
+    --shadow:
+        0 5px 20px rgba(59, 36, 22, 0.10);
+
+    --shadow-heavy:
+        0 10px 35px rgba(59, 36, 22, 0.20);
+
+
+    /* Border radius */
+
+    --radius-small: 8px;
+
+    --radius-medium: 14px;
+
+    --radius-large: 22px;
+
+}
+
+
+/* ==========================================
+   3. GLOBAL RESET
+========================================== */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+    scroll-padding-top: 20px;
+
+}
+
+
+body {
+
+    min-width: 320px;
+
+    font-family: var(--font-body);
+
+    background: var(--background);
+
+    color: var(--text-primary);
+
+    line-height: 1.7;
+
+    overflow-x: hidden;
+
+}
+
+
+body,
+button,
+input,
+select,
+textarea {
+
+    font-family: var(--font-body);
+
+}
+
+
+button,
+input,
+select,
+textarea {
+
+    font-size: inherit;
+
+}
+
+
+button,
+a {
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+
+button {
+
+    cursor: pointer;
+
+}
+
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+}
+
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+
+    font-family: var(--font-heading);
+
+    line-height: 1.3;
+
+}
+
+
+p {
+
+    color: var(--text-secondary);
+
+}
+
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+
+    outline: 3px solid var(--gold);
+
+    outline-offset: 4px;
+
+}
+
+
+[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* ==========================================
+   4. COMMON SECTION STYLES
+========================================== */
+
+section {
+
+    width: 100%;
+
+    padding: var(--section-padding);
+
+    position: relative;
+
+}
+
+
+.section-container {
+
+    width: 100%;
+
+    max-width: var(--container-width);
+
+    margin: 0 auto;
+
+    text-align: center;
+
+}
+
+
+section h2 {
+
+    color: var(--primary);
+
+    font-size: 25px;
+
+    font-weight: 600;
+
+    margin-bottom: 22px;
+
+}
+
+
+.section-subtitle {
+
+    color: var(--gold-dark);
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+}
+
+
+.section-description {
+
+    margin-bottom: 25px;
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   5. OPENING INVITATION
+========================================== */
+
+/* Opening invitation is hidden when JavaScript
+   is unavailable, preserving access to the page. */
+
+.invitation-opening {
+
+    display: none;
+
+}
+
+
+.js-enabled .invitation-opening {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    display: grid;
+
+    place-items: center;
+
+    padding: 25px;
+
+    background:
+        radial-gradient(
+            circle,
+            #a52a48 0%,
+            #800020 45%,
+            #580017 100%
+        );
+
+    text-align: center;
+
+    transition:
+        opacity 0.8s ease,
+        visibility 0.8s ease;
+
+}
+
+
+.opening-content {
+
+    width: 100%;
+
+    max-width: 450px;
+
+    padding: 35px 22px;
+
+    border: 2px solid var(--gold);
+
+    outline: 1px solid var(--gold);
+
+    outline-offset: 7px;
+
+    color: var(--gold-light);
+
+    animation: openingReveal 1.2s ease both;
+
+}
+
+
+.opening-blessing {
+
+    color: var(--gold-light);
+
+    font-family: var(--font-tamil);
+
+    font-size: 23px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.opening-content h1 {
+
+    color: var(--gold-light);
+
+    font-size: 34px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.opening-message {
+
+    color: var(--text-light);
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.opening-decoration {
+
+    height: 85px;
+
+    width: 85px;
+
+    margin: 0 auto 30px;
+
+    border: 2px solid var(--gold);
+
+    border-radius: 50%;
+
+    display: grid;
+
+    place-items: center;
+
+    position: relative;
+
+}
+
+
+.opening-decoration::before {
+
+    content: "❀";
+
+    color: var(--gold-light);
+
+    font-size: 50px;
+
+}
+
+
+.invitation-opening .primary-button {
+
+    margin: 0 auto;
+
+}
+
+
+/* Opening screen disappears */
+
+.js-enabled.invitation-opened .invitation-opening {
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+}
+
+
+/* Main webpage visibility */
+
+.js-enabled.invitation-not-opened .main-invitation {
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+}
+
+
+.main-invitation {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transition:
+        opacity 0.8s ease,
+        visibility 0.8s ease;
+
+}
+
+
+/* ==========================================
+   6. PRIMARY BUTTON
+========================================== */
+
+.primary-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 48px;
+
+    min-width: 150px;
+
+    padding: 12px 25px;
+
+    background: var(--primary);
+
+    color: var(--text-light);
+
+    border: 1px solid var(--gold);
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+.primary-button:hover {
+
+    background: var(--primary-dark);
+
+    transform: translateY(-2px);
+
+}
+
+
+.primary-button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ==========================================
+   7. OPENING ANIMATION
+========================================== */
+
+@keyframes openingReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px) scale(0.95);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   8. HERO SECTION
+========================================== */
+
+.hero-section {
+
+    background:
+        linear-gradient(
+            180deg,
+            #800020 0%,
+            #710019 100%
+        );
+
+    color: var(--gold-light);
+
+    padding: 65px 20px 55px;
+
+    overflow: hidden;
+
+}
+
+
+.hero-section::before,
+.hero-section::after {
+
+    content: "✿";
+
+    position: absolute;
+
+    color: rgba(244, 213, 141, 0.20);
+
+    font-size: 85px;
+
+}
+
+
+.hero-section::before {
+
+    top: 10px;
+
+    left: -20px;
+
+}
+
+
+.hero-section::after {
+
+    bottom: 10px;
+
+    right: -20px;
+
+}
+
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    max-width: 600px;
+
+    margin: 0 auto;
+
+}
+
+
+.hero-section .section-subtitle {
+
+    color: var(--gold-light);
+
+    margin-bottom: 25px;
+
+}
+
+
+.couple-names {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 5px;
+
+    color: var(--gold-light);
+
+    font-size: clamp(30px, 9vw, 45px);
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+
+}
+
+
+.couple-separator {
+
+    font-family: var(--font-heading);
+
+    font-size: 27px;
+
+    color: var(--gold);
+
+}
+
+
+.hero-description {
+
+    color: var(--text-light);
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.couple-main-image {
+
+    width: 100%;
+
+    max-width: 340px;
+
+    height: 380px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    margin: 0 auto 25px;
+
+    border: 4px solid var(--gold);
+
+    border-radius: 180px 180px 15px 15px;
+
+    box-shadow: var(--shadow-heavy);
+
+}
+
+
+.wedding-date {
+
+    display: inline-block;
+
+    color: var(--gold-light);
+
+    font-family: var(--font-heading);
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    padding: 10px 20px;
+
+    border-top: 1px solid var(--gold);
+
+    border-bottom: 1px solid var(--gold);
+
+}
+
+
+/* ==========================================
+   9. FAMILY INVITATION
+========================================== */
+
+.message-section {
+
+    background: var(--background);
+
+    text-align: center;
+
+}
+
+
+.message-section h2 {
+
+    font-size: 24px;
+
+}
+
+
+#invitation-description {
+
+    font-size: 15px;
+
+    max-width: 500px;
+
+    margin: 0 auto 30px;
+
+}
+
+
+.family-details {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+
+}
+
+
+.family-details > div {
+
+    background: var(--surface);
+
+    border: var(--border-gold);
+
+    padding: 20px;
+
+    border-radius: var(--radius-medium);
+
+    box-shadow: var(--shadow);
+
+}
+
+
+.family-details h3 {
+
+    color: var(--primary);
+
+    font-size: 17px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.family-details p {
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   10. COUNTDOWN
+========================================== */
+
+.countdown-section {
+
+    background: var(--primary);
+
+    color: var(--text-light);
+
+}
+
+
+.countdown-section h2 {
+
+    color: var(--gold-light);
+
+    font-size: 23px;
+
+}
+
+
+.countdown-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 8px;
+
+    max-width: 500px;
+
+    margin: 0 auto;
+
+}
+
+
+.countdown-item {
+
+    padding: 15px 5px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: var(--radius-small);
+
+    background: rgba(255, 255, 255, 0.06);
+
+}
+
+
+.countdown-item span {
+
+    display: block;
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(22px, 6vw, 32px);
+
+    font-weight: 700;
+
+    color: var(--gold-light);
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+.countdown-item p {
+
+    color: var(--text-light);
+
+    font-size: 11px;
+
+    margin-top: 5px;
+
+}
+
+
+/* ==========================================
+   11. WEDDING DETAILS
+========================================== */
+
+.details-section {
+
+    background: var(--background);
+
+}
+
+
+.venue-image {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: var(--radius-medium);
+
+    border: 2px solid var(--gold);
+
+    margin: 0 auto 25px;
+
+}
+
+
+.wedding-information {
+
+    background: var(--surface);
+
+    border: var(--border-gold);
+
+    border-radius: var(--radius-medium);
+
+    padding: 25px 15px;
+
+    box-shadow: var(--shadow);
+
+}
+
+
+.detail-item {
+
+    margin-bottom: 20px;
+
+}
+
+
+.detail-item h3 {
+
+    color: var(--gold-dark);
+
+    font-size: 15px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.detail-item p {
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   12. WEDDING EVENTS
+========================================== */
+
+.events-section {
+
+    background: var(--background-dark);
+
+}
+
+
+.events-container {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+
+}
+
+
+.event-card {
+
+    background: var(--surface);
+
+    border: var(--border-gold);
+
+    border-radius: var(--radius-medium);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    text-align: left;
+
+    padding-bottom: 20px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.event-card:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+.event-card img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+}
+
+
+.event-card h3 {
+
+    color: var(--primary);
+
+    font-size: 20px;
+
+    margin: 18px 18px 8px;
+
+}
+
+
+.event-card p {
+
+    margin: 5px 18px;
+
+    font-size: 14px;
+
+}
+
+
+.event-map-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 44px;
+
+    margin: 15px 18px 0;
+
+    color: var(--primary);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    text-decoration: underline;
+
+    text-underline-offset: 4px;
+
+}
+
+
+/* ==========================================
+   13. PHOTO GALLERY
+========================================== */
+
+.gallery-section {
+
+    background: var(--background);
+
+}
+
+
+.gallery-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+}
+
+
+.gallery-item {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    border: 2px solid var(--gold);
+
+    border-radius: var(--radius-small);
+
+    overflow: hidden;
+
+    background: var(--surface);
+
+    padding: 0;
+
+    text-align: center;
+
+}
+
+
+.gallery-item img {
+
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+
+}
+
+
+.gallery-item:hover img {
+
+    transform: scale(1.06);
+
+}
+
+
+.gallery-item span {
+
+    display: block;
+
+    padding: 8px 5px;
+
+    color: var(--primary);
+
+    font-family: var(--font-heading);
+
+    font-size: 12px;
+
+}
+
+
+/* ==========================================
+   14. GALLERY IMAGE VIEWER
+========================================== */
+
+.gallery-viewer {
+
+    position: fixed;
+
+    width: min(95%, 800px);
+
+    max-width: 800px;
+
+    max-height: 90vh;
+
+    margin: auto;
+
+    padding: 35px 12px 12px;
+
+    border: 2px solid var(--gold);
+
+    border-radius: var(--radius-medium);
+
+    background: var(--background);
+
+    overflow: auto;
+
+}
+
+
+.gallery-viewer::backdrop {
+
+    background: rgba(30, 10, 10, 0.90);
+
+    backdrop-filter: blur(4px);
+
+}
+
+
+.gallery-viewer img {
+
+    max-width: 100%;
+
+    max-height: 80vh;
+
+    width: auto;
+
+    height: auto;
+
+    margin: auto;
+
+    object-fit: contain;
+
+}
+
+
+.close-button {
+
+    position: absolute;
+
+    top: 5px;
+
+    right: 12px;
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    background: var(--primary);
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+
+}
+
+
+/* ==========================================
+   15. RSVP SECTION
+========================================== */
+
+.rsvp-section {
+
+    background: var(--background-dark);
+
+}
+
+
+.rsvp-section > .section-container > p {
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+
+}
+
+
+#rsvp-form {
+
+    max-width: 480px;
+
+    margin: auto;
+
+    padding: 25px 18px;
+
+    background: var(--surface);
+
+    border: var(--border-gold);
+
+    border-radius: var(--radius-large);
+
+    box-shadow: var(--shadow);
+
+    text-align: left;
+
+}
+
+
+.form-group {
+
+    margin-bottom: 18px;
+
+}
+
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: var(--primary);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    display: block;
+
+    width: 100%;
+
+    min-height: 48px;
+
+    padding: 12px;
+
+    border: 1px solid #d9c49b;
+
+    border-radius: var(--radius-small);
+
+    background: #fffefa;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+
+}
+
+
+.form-group textarea {
+
+    resize: vertical;
+
+    min-height: 95px;
+
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    outline: none;
+
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 2px rgba(128, 0, 32, 0.12);
+
+}
+
+
+#rsvp-submit {
+
+    width: 100%;
+
+    margin-top: 5px;
+
+}
+
+
+.rsvp-status {
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+}
+
+
+/* ==========================================
+   16. CLOSING MESSAGE
+========================================== */
+
+.closing-section {
+
+    background: var(--primary);
+
+    text-align: center;
+
+    padding-top: 60px;
+
+    padding-bottom: 60px;
+
+}
+
+
+.closing-section h2 {
+
+    color: var(--gold-light);
+
+}
+
+
+.closing-section p {
+
+    color: var(--text-light);
+
+    font-size: 15px;
+
+}
+
+
+.closing-couple-names {
+
+    margin-top: 25px;
+
+    font-family: var(--font-heading);
+
+    font-size: 22px !important;
+
+    color: var(--gold-light) !important;
+
+}
+
+
+/* ==========================================
+   17. FOOTER
+========================================== */
+
+.footer {
+
+    background: var(--primary-dark);
+
+    color: var(--gold-light);
+
+    padding: 25px 15px;
+
+    text-align: center;
+
+}
+
+
+.footer p {
+
+    color: var(--gold-light);
+
+    font-size: 12px;
+
+    margin: 5px 0;
+
+}
+
+
+/* ==========================================
+   18. FLOATING ACTION BUTTONS
+========================================== */
+
+.floating-actions {
+
+    position: fixed;
+
+    z-index: 500;
+
+    right: 15px;
+
+    bottom: calc(20px + env(safe-area-inset-bottom));
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 12px;
+
+}
+
+
+.floating-button {
+
+    min-width: 48px;
+
+    min-height: 48px;
+
+    padding: 10px 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 50px;
+
+    background: var(--primary);
+
+    color: var(--gold-light);
+
+    box-shadow: var(--shadow-heavy);
+
+    font-weight: 600;
+
+    font-size: 14px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.floating-button:hover {
+
+    transform: scale(1.08);
+
+}
+
+
+/* ==========================================
+   19. SMALL MOBILE SCREENS
+========================================== */
+
+@media (max-width: 360px) {
+
+    :root {
+
+        --section-padding: 40px 14px;
+
+    }
+
+    .couple-names {
+
+        font-size: 29px;
+
+    }
+
+    .countdown-container {
+
+        gap: 5px;
+
+    }
+
+    .countdown-item {
+
+        padding: 12px 3px;
+
+    }
+
+    .countdown-item p {
+
+        font-size: 10px;
+
+    }
+
+    .opening-content h1 {
+
+        font-size: 29px;
+
+    }
+
+}
+
+
+/* ==========================================
+   20. TABLETS
+========================================== */
+
+@media (min-width: 600px) {
+
+    :root {
+
+        --section-padding: 65px 30px;
+
+    }
+
+
+    .family-details {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .events-container {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+    .gallery-container {
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 16px;
+
+    }
+
+
+    .countdown-container {
+
+        gap: 15px;
+
+    }
+
+
+    .countdown-item {
+
+        padding: 20px 10px;
+
+    }
+
+
+    .couple-names {
+
+        font-size: 45px;
+
+    }
+
+}
+
+
+/* ==========================================
+   21. DESKTOP
+========================================== */
+
+@media (min-width: 900px) {
+
+    body {
+
+        background: #eee5d6;
+
+    }
+
+
+    .main-invitation {
+
+        max-width: 900px;
+
+        margin: 0 auto;
+
+        background: var(--background);
+
+        box-shadow: var(--shadow-heavy);
+
+    }
+
+
+    .gallery-container {
+
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    }
+
+
+    .hero-section {
+
+        padding: 80px 30px;
+
+    }
+
+
+    .opening-content {
+
+        padding: 50px 35px;
+
+    }
+
+}
+
+
+/* ==========================================
+   22. ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
